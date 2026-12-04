@@ -1372,3 +1372,16 @@ section {
     line-height: 1.5;
     margin-bottom: 0;
 }
+
+.paper-link {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cyan);
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.paper-link:hover,
+.paper-link:focus-visible {
+    text-decoration: underline;
+}
