@@ -1356,13 +1356,23 @@ section {
 }
 
 .paper-badge {
-    font-size: 0.85rem;
-    font-weight: 600;
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    background: rgb(32 217 255 / 12%);
     color: var(--cyan);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    vertical-align: 2px;
     white-space: nowrap;
 }
 
 .paper-badge.oral {
+    background: rgb(255 140 60 / 14%);
     color: var(--orange);
 }
 
@@ -1374,14 +1384,22 @@ section {
 }
 
 .paper-link {
-    font-size: 0.85rem;
-    font-weight: 600;
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.12rem 0.55rem;
+    border: 1px solid var(--cyan);
+    border-radius: 4px;
     color: var(--cyan);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.4;
+    vertical-align: 2px;
     white-space: nowrap;
     text-decoration: none;
+    transition: var(--transition);
 }
 
 .paper-link:hover,
 .paper-link:focus-visible {
-    text-decoration: underline;
+    background: rgb(32 217 255 / 15%);
 }
