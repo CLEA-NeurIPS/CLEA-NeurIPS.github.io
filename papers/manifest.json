@@ -1,0 +1,240 @@
+{
+  "venue": "NeurIPS.cc/2026/Workshop/CLEA",
+  "source": "OpenReview current PDF of each paper with a PDF button on the site",
+  "papers": [
+    {
+      "number": 9,
+      "title": "Memory as the Organization of Knowledge: Four Neural Principles for Adaptive Agents",
+      "forum": "Dg3Et2yWUu",
+      "file": "CLEA2026_9.pdf",
+      "bytes": 273268,
+      "sha256": "f6ba69d6625f1a27e264536dd9c6cd878f7548d532a56c87b6d9b1e7b62d6b77",
+      "downloaded_at": "2026-12-06T05:13:07.856678+00:00"
+    },
+    {
+      "number": 10,
+      "title": "HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory",
+      "forum": "tq994MIqLd",
+      "file": "CLEA2026_10.pdf",
+      "bytes": 1467775,
+      "sha256": "3d325308b67ad7e14f7813807215ad9b94fad4ef9543713f207273b06064c6bb",
+      "downloaded_at": "2026-12-06T05:13:08.167701+00:00"
+    },
+    {
+      "number": 11,
+      "title": "Designer-RSI: Evolving Procedural Memory in the Wild for Agentic Graphic Design",
+      "forum": "h5wA2lLukD",
+      "file": "CLEA2026_11.pdf",
+      "bytes": 26038575,
+      "sha256": "80ce88dc51d0eb959d8eb45661cb2bad2567697dee700d78498c1c9bbe9c34e6",
+      "downloaded_at": "2026-12-06T05:13:06.210906+00:00"
+    },
+    {
+      "number": 12,
+      "title": "Measurable by Construction: Contradiction Density and the Evaluation of Belief-Forming Memory",
+      "forum": "UDLufooqak",
+      "file": "CLEA2026_12.pdf",
+      "bytes": 104767,
+      "sha256": "8659779ac35ed37f1cae341d7f8a4dab30841bd502e12e7b2f68bbe2bd051730",
+      "downloaded_at": "2026-12-06T05:13:08.676952+00:00"
+    },
+    {
+      "number": 16,
+      "title": "AURA: Amortized, User-Conditioned Reranking Adapters for Personalized LLM Agents",
+      "forum": "h6hRMF2BFF",
+      "file": "CLEA2026_16.pdf",
+      "bytes": 384369,
+      "sha256": "bce5b45f764986e9dac79f1142ae775ebdce856162284bb0a704dba0f7d0d83e",
+      "downloaded_at": "2026-12-06T05:13:09.073417+00:00"
+    },
+    {
+      "number": 18,
+      "title": "EconSkills: Studying Skill Transfer and Retrieval for Web Agents on Live Economic Data",
+      "forum": "8EUhTJX6Ud",
+      "file": "CLEA2026_18.pdf",
+      "bytes": 9526168,
+      "sha256": "9dc03da1f41d6250042805680072255aae5086229c21f3f44c0a39e0283ec40e",
+      "downloaded_at": "2026-12-06T05:13:09.479914+00:00"
+    },
+    {
+      "number": 22,
+      "title": "UniSD: Towards A Unified Self-Distillation Framework for Large Language Models",
+      "forum": "zA2XV6JuJE",
+      "file": "CLEA2026_22.pdf",
+      "bytes": 1729125,
+      "sha256": "00dfc1e47323807ed5b0a9cde295ad3a61bdbe5138c774e3f03e38746be3e3c6",
+      "downloaded_at": "2026-12-06T05:13:09.828305+00:00"
+    },
+    {
+      "number": 34,
+      "title": "ASTRA - Agentic System for Ticket Resolution and Analysis",
+      "forum": "jVBeWYfuBL",
+      "file": "CLEA2026_34.pdf",
+      "bytes": 1638645,
+      "sha256": "058a1e9482296796814100def818ed49af432e5a5c4d6c5f32f910174ad6b5de",
+      "downloaded_at": "2026-12-06T05:13:10.093243+00:00"
+    },
+    {
+      "number": 35,
+      "title": "EchoPath: Execution-Level Replayable Memory for GUI Agents",
+      "forum": "ghsxUQryWB",
+      "file": "CLEA2026_35.pdf",
+      "bytes": 1336822,
+      "sha256": "4a8fec40e55c81f149b42979a8b06189b838d2454c7229bc385745428f36575b",
+      "downloaded_at": "2026-12-06T05:13:10.322180+00:00"
+    },
+    {
+      "number": 37,
+      "title": "RECAST: dynamic REplay for Counterfactual Agentic Simulation from static Trajectories",
+      "forum": "GROxtWqqwX",
+      "file": "CLEA2026_37.pdf",
+      "bytes": 463584,
+      "sha256": "34076a1b32bf0f0dd72da930c692a6e415aafbcb5f3b20162eeaef8f3c36dd9b",
+      "downloaded_at": "2026-12-06T05:13:10.544229+00:00"
+    },
+    {
+      "number": 42,
+      "title": "CONTRAMEM: Learning Self-Evolving Procedural Memory from Contrasting Multi-Model Trajectories",
+      "forum": "GajJ27IhbQ",
+      "file": "CLEA2026_42.pdf",
+      "bytes": 4397693,
+      "sha256": "0c0589741cdc7b85abe2fe963aabee3731b1a83b8b9087d9ddc1430bf3eaaa02",
+      "downloaded_at": "2026-12-06T05:13:06.638192+00:00"
+    },
+    {
+      "number": 43,
+      "title": "REM: What to Store, When to Recall, What to Forget in Experience Memory for Coding Agents",
+      "forum": "CJozydOwbX",
+      "file": "CLEA2026_43.pdf",
+      "bytes": 967918,
+      "sha256": "fdf9ba1d6579545acbae0e1d8d17e9c19cc191367e845863d8de94ec1c72f7ce",
+      "downloaded_at": "2026-12-06T05:13:10.871849+00:00"
+    },
+    {
+      "number": 44,
+      "title": "Continual Evaluation for Enterprise Agent Governance: Architecture and Evidence from a Policy Layer",
+      "forum": "ljkIKuq4KY",
+      "file": "CLEA2026_44.pdf",
+      "bytes": 114292,
+      "sha256": "5833e5809dd760698629394091269e8a2843fcd38c2c0ae417f9ebb550ca1df5",
+      "downloaded_at": "2026-12-06T05:13:11.089845+00:00"
+    },
+    {
+      "number": 46,
+      "title": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills",
+      "forum": "0lPrXlk33k",
+      "file": "CLEA2026_46.pdf",
+      "bytes": 86997,
+      "sha256": "d4566109b9a8ba65b6ae876e6139c97d9a1f187a55d986b728a37d4bd77d80c9",
+      "downloaded_at": "2026-12-06T05:13:11.315510+00:00"
+    },
+    {
+      "number": 47,
+      "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
+      "forum": "jgc0U3zRFp",
+      "file": "CLEA2026_47.pdf",
+      "bytes": 428289,
+      "sha256": "4e7fa6df397965b1caaa1b1e079f50a3e31752e45cb7e79ca1a66105516ddff7",
+      "downloaded_at": "2026-12-06T05:13:11.596176+00:00"
+    },
+    {
+      "number": 54,
+      "title": "Training-Free Continual Learning for Multimodal Forecasting via Prompt Evolution",
+      "forum": "K3MXpzY8Kk",
+      "file": "CLEA2026_54.pdf",
+      "bytes": 353916,
+      "sha256": "34e59e971e3479b23a99da07ccebcb4328702066ae994de3638d2cff638832d2",
+      "downloaded_at": "2026-12-06T05:13:11.781786+00:00"
+    },
+    {
+      "number": 57,
+      "title": "ESCROW: Guarded and Dual-Objective Continual Maintenance for Agents in Policy-Governed Enterprise Workflows",
+      "forum": "1PE3Fm0lEQ",
+      "file": "CLEA2026_57.pdf",
+      "bytes": 1436050,
+      "sha256": "6fbaa7e24cf7b08b1bfa23fdc7c7aa5d90b2bd86bf8f2c17b654e09dd826d536",
+      "downloaded_at": "2026-12-06T05:13:12.096433+00:00"
+    },
+    {
+      "number": 58,
+      "title": "Benchmarking Continual Learning in Orchestration Agents",
+      "forum": "TaVxmS2vsG",
+      "file": "CLEA2026_58.pdf",
+      "bytes": 597042,
+      "sha256": "3ee9350d646b324fd07b71bc9865d5f2822fbb9ce92c8054ccdaedc8794462c7",
+      "downloaded_at": "2026-12-06T05:13:12.292435+00:00"
+    },
+    {
+      "number": 63,
+      "title": "When the Cross-Silo Federation Goes Offline: Continual Learning for Site Onboarding with Limited Unlabeled Data",
+      "forum": "yNFwYUGJv7",
+      "file": "CLEA2026_63.pdf",
+      "bytes": 4334678,
+      "sha256": "4b1e321ec2993769e3f34b473bff8d781bc934cea047e6253f9724d166b0094a",
+      "downloaded_at": "2026-12-06T05:13:12.634364+00:00"
+    },
+    {
+      "number": 64,
+      "title": "Beyond Leaderboards: Continual, Task-Specific LLM Evaluation for Enterprise Finance",
+      "forum": "NhkbikIaLQ",
+      "file": "CLEA2026_64.pdf",
+      "bytes": 421109,
+      "sha256": "e4cb08ff2a3d224d400e30a727d8e7363caf503a0408930c842106c1a22ccd21",
+      "downloaded_at": "2026-12-06T05:13:12.831095+00:00"
+    },
+    {
+      "number": 65,
+      "title": "A Self-Improving Agent that Grows its Own DSL: Oracle-Free Operator Induction for Exact Question Answering",
+      "forum": "DFYm50xs73",
+      "file": "CLEA2026_65.pdf",
+      "bytes": 1872402,
+      "sha256": "3d5af7113f6c7bd02ea4c94d03235c8fe02b89603e085d51c7222d3677280fac",
+      "downloaded_at": "2026-12-06T05:13:13.201129+00:00"
+    },
+    {
+      "number": 67,
+      "title": "DKL: Decoupled Knowledge Learning for Instruction-Tuned Language Models",
+      "forum": "zPlS9S7rM3",
+      "file": "CLEA2026_67.pdf",
+      "bytes": 5540364,
+      "sha256": "a0291b2c89fba57647eadce4679e0ca38b34ab20ebdf115b6b679cf7368d9d06",
+      "downloaded_at": "2026-12-06T05:13:07.066931+00:00"
+    },
+    {
+      "number": 72,
+      "title": "When Accumulated Memory Starts to Hurt: Forgetting and Cost in Non-Parametric Continual Adaptation",
+      "forum": "Pd6ug4nbyW",
+      "file": "CLEA2026_72.pdf",
+      "bytes": 382347,
+      "sha256": "94357cff77e1f6ab4d7f83b767cb404d1d442f41d2f65bdec972502dd90dba9c",
+      "downloaded_at": "2026-12-06T05:13:13.392565+00:00"
+    },
+    {
+      "number": 74,
+      "title": "Conservative-First Release Mitigates Verifier Overfitting in Generated Agent Workflows",
+      "forum": "5p7FUv2EfI",
+      "file": "CLEA2026_74.pdf",
+      "bytes": 280142,
+      "sha256": "2a07971d85dceb1ed077cd0a2b36ede7777590dbfc790f32fedc4d0f572d24c7",
+      "downloaded_at": "2026-12-06T05:13:07.311347+00:00"
+    },
+    {
+      "number": 75,
+      "title": "Scaling Proactive Compute: When the Agent Anticipates the Task",
+      "forum": "2LuS0Dfc6Y",
+      "file": "CLEA2026_75.pdf",
+      "bytes": 34903584,
+      "sha256": "a3be0140ac1cb962c03e6a5d1ffe9c93c5f5efa4362cfded2703d2f0ae107e1a",
+      "downloaded_at": "2026-12-06T05:13:14.203627+00:00"
+    },
+    {
+      "number": 78,
+      "title": "Towards continual in-context learning via training Cartridges at test time",
+      "forum": "ln8GzmyVxh",
+      "file": "CLEA2026_78.pdf",
+      "bytes": 5503223,
+      "sha256": "837363d50505a7efdd6e98c08d27908da6bba0e8663797e519a1ffb6777bb839",
+      "downloaded_at": "2026-12-06T05:13:07.660765+00:00"
+    }
+  ]
+}
