@@ -156,6 +156,15 @@
       "downloaded_at": "2026-12-06T05:13:11.781786+00:00"
     },
     {
+      "number": 55,
+      "title": "Adaptive Auto-Harness: Sustained Self-Improvement on Open-Ended Task Streams",
+      "forum": "UDdlNs6TxU",
+      "file": "CLEA2026_55.pdf",
+      "bytes": 1969306,
+      "sha256": "c3d8a66cb255af448d1cce7fa7275bfedbf6da684aa3bdceabbf27f9aae18e1b",
+      "downloaded_at": "2026-12-06T05:41:29.132028+00:00"
+    },
+    {
       "number": 57,
       "title": "ESCROW: Guarded and Dual-Objective Continual Maintenance for Agents in Policy-Governed Enterprise Workflows",
       "forum": "1PE3Fm0lEQ",
