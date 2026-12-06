@@ -490,6 +490,13 @@ section {
     font-style: italic;
 }
 
+.talk-title {
+    display: block;
+    margin-top: 0.3rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
 .paper-list {
     list-style: none;
     margin: 1.25rem 0 0;
@@ -616,6 +623,15 @@ section {
     color: var(--cyan);
     font-weight: 600;
     margin-bottom: 1rem;
+}
+
+.speaker-talk {
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--text);
+    margin: -0.5rem auto 1rem;
+    max-width: 22rem;
 }
 
 .speaker-bio {
