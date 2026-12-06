@@ -39,6 +39,15 @@
       "downloaded_at": "2026-12-06T05:13:08.676952+00:00"
     },
     {
+      "number": 15,
+      "title": "Assurance Has a Half-Life: Why Continual Learning Breaks Point-in-Time Governance for Enterprise AI Agents",
+      "forum": "sgitTGGkUi",
+      "file": "CLEA2026_15.pdf",
+      "bytes": 164087,
+      "sha256": "bf42a34d64610a1f03dde83e241e4aa82468084bdb565e0744ca16ef2a6e68ec",
+      "downloaded_at": "2026-12-06T05:35:33.968513+00:00"
+    },
+    {
       "number": 16,
       "title": "AURA: Amortized, User-Conditioned Reranking Adapters for Personalized LLM Agents",
       "forum": "h6hRMF2BFF",
