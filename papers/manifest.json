@@ -66,6 +66,15 @@
       "downloaded_at": "2026-12-06T05:13:09.479914+00:00"
     },
     {
+      "number": 20,
+      "title": "Change Passports: A Machine-Readable Standard for Auditable Artifact Promotion in Continually-Learning Agents",
+      "forum": "GSN3q30n3D",
+      "file": "CLEA2026_20.pdf",
+      "bytes": 235361,
+      "sha256": "314d8b61cfa588a1bb5a307c23d3efc06bf7c5a1e9b15856dccfe145eb2df7c3",
+      "downloaded_at": "2026-12-08T21:12:40.763318+00:00"
+    },
+    {
       "number": 22,
       "title": "UniSD: Towards A Unified Self-Distillation Framework for Large Language Models",
       "forum": "zA2XV6JuJE",
@@ -73,6 +82,15 @@
       "bytes": 1729125,
       "sha256": "00dfc1e47323807ed5b0a9cde295ad3a61bdbe5138c774e3f03e38746be3e3c6",
       "downloaded_at": "2026-12-06T05:13:09.828305+00:00"
+    },
+    {
+      "number": 31,
+      "title": "Privileged Context as Drift in On-Policy Self-Distillation",
+      "forum": "GzC1YWDjCc",
+      "file": "CLEA2026_31.pdf",
+      "bytes": 602469,
+      "sha256": "0ff72eea8527c02fd2cb8ee46963f57a73576017a29e73e5b04aeac13b04cc8c",
+      "downloaded_at": "2026-12-08T21:12:41.311501+00:00"
     },
     {
       "number": 34,
@@ -250,9 +268,9 @@
       "title": "Towards continual in-context learning via training Cartridges at test time",
       "forum": "ln8GzmyVxh",
       "file": "CLEA2026_78.pdf",
-      "bytes": 5503223,
-      "sha256": "837363d50505a7efdd6e98c08d27908da6bba0e8663797e519a1ffb6777bb839",
-      "downloaded_at": "2026-12-06T05:13:07.660765+00:00"
+      "bytes": 6137322,
+      "sha256": "6e24bf489ba352d02c6bc0bf54463bb7db2ee59e264633f7ebabce2222d8d21e",
+      "downloaded_at": "2026-12-08T21:12:38.734301+00:00"
     }
   ]
 }
