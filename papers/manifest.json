@@ -3,6 +3,15 @@
   "source": "OpenReview current PDF of each paper with a PDF button on the site",
   "papers": [
     {
+      "number": 6,
+      "title": "Position: The MLOps-to-LLMOps Transition Demands a New Operational Paradigm",
+      "forum": "Uvjw8BuVBA",
+      "file": "CLEA2026_6.pdf",
+      "bytes": 110545,
+      "sha256": "99cae8fbf70b88e33fa9510b25d0dadc67d92a4be5a5d5e57aea0f25d325a49b",
+      "downloaded_at": "2026-12-09T15:06:10.292182+00:00"
+    },
+    {
       "number": 9,
       "title": "Memory as the Organization of Knowledge: Four Neural Principles for Adaptive Agents",
       "forum": "Dg3Et2yWUu",
