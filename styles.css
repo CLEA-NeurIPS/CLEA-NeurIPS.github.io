@@ -490,6 +490,16 @@ section {
     font-style: italic;
 }
 
+.keynote-line {
+    display: block;
+    margin-top: 0.3rem;
+}
+
+.kn-label {
+    font-weight: 400;
+    color: var(--muted);
+}
+
 .talk-title {
     display: block;
     margin-top: 0.3rem;
