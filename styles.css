@@ -549,7 +549,7 @@ section {
     flex-wrap: wrap;
     justify-content: center;
     gap: 3rem;
-    max-width: 1000px;
+    max-width: 1136px;
     margin: 0 auto;
 }
 
@@ -586,8 +586,8 @@ section {
 
 /* Shared keynote card: two photos, one affiliation */
 .speaker-duo {
-    flex-basis: 375px;
-    max-width: 400px;
+    flex: 0 1 auto;
+    max-width: none;
 }
 
 .speaker-duo-images {
@@ -602,18 +602,23 @@ section {
     margin: 0 auto 1.5rem;
 }
 
+.speaker-duo-person h3 {
+    white-space: nowrap;
+}
+
 @media (max-width: 480px) {
     .speaker-duo .speaker-image {
         width: 140px;
         height: 140px;
     }
-}
 
-/* Smaller font, but the same line box as a regular h3 (1.5rem x 1.3)
-   so names and the affiliation line up with the neighbouring cards. */
-.speaker-duo-person h3 {
-    font-size: 1.05rem;
-    line-height: 1.95rem;
+    .speaker-duo-person {
+        flex: 1 1 0;
+    }
+
+    .speaker-duo-person h3 {
+        white-space: normal;
+    }
 }
 
 .speaker-image-link:hover .speaker-image {
