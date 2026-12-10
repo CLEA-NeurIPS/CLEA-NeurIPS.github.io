@@ -174,6 +174,15 @@
       "downloaded_at": "2026-12-06T05:13:11.596176+00:00"
     },
     {
+      "number": 49,
+      "title": "PRISM: Prompt-Refined In-Context System Modeling for Financial Retrieval",
+      "forum": "s56WTozxyS",
+      "file": "CLEA2026_49.pdf",
+      "bytes": 1749164,
+      "sha256": "9bc691c263713a8fec2e02e32d7cae274267d3c418215ed3c243421158c716ce",
+      "downloaded_at": "2026-12-10T19:51:01.458552+00:00"
+    },
+    {
       "number": 54,
       "title": "Training-Free Continual Learning for Multimodal Forecasting via Prompt Evolution",
       "forum": "K3MXpzY8Kk",
@@ -208,6 +217,15 @@
       "bytes": 597042,
       "sha256": "3ee9350d646b324fd07b71bc9865d5f2822fbb9ce92c8054ccdaedc8794462c7",
       "downloaded_at": "2026-12-06T05:13:12.292435+00:00"
+    },
+    {
+      "number": 60,
+      "title": "Passing the Accuracy SLA While Failing the Fairness One: Why Disparity Must Be Measured Directly in Continually Updated Classifiers",
+      "forum": "F2wgPZk9WN",
+      "file": "CLEA2026_60.pdf",
+      "bytes": 1892556,
+      "sha256": "30f239953ad291c548bfd1a0e3f1f45d66ca69d1a478f0a835e060efd61f3096",
+      "downloaded_at": "2026-12-10T19:50:55.902445+00:00"
     },
     {
       "number": 61,
