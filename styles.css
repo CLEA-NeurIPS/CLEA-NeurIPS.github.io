@@ -576,7 +576,8 @@ section {
 
 /* Shared keynote card: two photos, one affiliation */
 .speaker-duo {
-    max-width: 340px;
+    flex-basis: 375px;
+    max-width: 400px;
 }
 
 .speaker-duo-images {
@@ -586,9 +587,16 @@ section {
 }
 
 .speaker-duo .speaker-image {
-    width: 140px;
-    height: 140px;
+    width: 180px;
+    height: 180px;
     margin: 0 auto 1rem;
+}
+
+@media (max-width: 480px) {
+    .speaker-duo .speaker-image {
+        width: 140px;
+        height: 140px;
+    }
 }
 
 .speaker-duo-person h3 {
