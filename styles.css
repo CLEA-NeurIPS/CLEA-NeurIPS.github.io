@@ -599,7 +599,7 @@ section {
 .speaker-duo .speaker-image {
     width: 180px;
     height: 180px;
-    margin: 0 auto 1rem;
+    margin: 0 auto 1.5rem;
 }
 
 @media (max-width: 480px) {
@@ -609,8 +609,11 @@ section {
     }
 }
 
+/* Smaller font, but the same line box as a regular h3 (1.5rem x 1.3)
+   so names and the affiliation line up with the neighbouring cards. */
 .speaker-duo-person h3 {
     font-size: 1.05rem;
+    line-height: 1.95rem;
 }
 
 .speaker-image-link:hover .speaker-image {
