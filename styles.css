@@ -1514,3 +1514,176 @@ section {
         scroll-margin-top: 5.25rem;
     }
 }
+
+/* ===========================
+   PHONE LAYOUT PASS
+   One block, placed last so it overrides the earlier breakpoint rules.
+   Goals: no sideways scrolling, shorter page, readable schedule.
+   =========================== */
+@media (max-width: 768px) {
+    /* Hero: the 35vh min-height left big empty bands around a short image */
+    .hero {
+        min-height: 0;
+        padding: 1rem 1rem 0.5rem;
+    }
+
+    /* CFP: .cfp-content is flex, so the old grid-template-columns rule never
+       applied and the two columns squeezed side by side (page overflowed). */
+    .cfp-content {
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    .cfp-right {
+        gap: 1.25rem;
+    }
+
+    .cfp-box {
+        padding: 1.25rem;
+    }
+
+    /* Schedule facts (date / place / format): tighter stack */
+    .schedule-details {
+        gap: 0.75rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .detail-item {
+        padding: 0.7rem 1rem;
+        min-height: 0;
+        width: 100%;
+    }
+
+    /* Organizers: two per row instead of one */
+    .organizers-grid {
+        gap: 1.5rem 1rem;
+    }
+
+    .organizer-card {
+        flex: 0 1 calc(50% - 0.5rem);
+        min-width: 0;
+    }
+
+    .organizer-image {
+        width: 96px;
+        height: 96px;
+    }
+
+    /* Reviewers: two compact columns (96 cards were ~10,700px tall) */
+    .reviewers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    .reviewer-card {
+        padding: 0.7rem 0.8rem;
+    }
+
+    .reviewer-card h3 {
+        font-size: 0.85rem;
+        margin-bottom: 0.2rem;
+        overflow-wrap: break-word;
+    }
+
+    .reviewer-position,
+    .reviewer-org {
+        font-size: 0.78rem;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Schedule table: stack time above event so the event text gets the full
+       width instead of a narrow column beside a wide time column. */
+    .schedule-table thead {
+        display: none;
+    }
+
+    .schedule-table,
+    .schedule-table tbody,
+    .schedule-table tr,
+    .schedule-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .schedule-table tbody tr {
+        padding: 0.85rem 1rem;
+    }
+
+    .schedule-table .time-cell {
+        width: auto;
+        padding: 0 0 0.3rem;
+        font-size: 0.85rem;
+    }
+
+    .schedule-table .event-cell {
+        padding: 0;
+        font-size: 0.95rem;
+    }
+
+    .paper-list li {
+        font-size: 0.85rem;
+    }
+
+    /* Keynote speakers and panelists: two per row, smaller photos; the
+       shared Azalia & Shayan card takes a full row. */
+    .speakers-grid {
+        gap: 1.75rem 0.75rem;
+    }
+
+    .speaker-card {
+        flex: 1 1 40%;
+        max-width: 50%;
+    }
+
+    .speaker-image {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 0.9rem;
+    }
+
+    .speaker-card h3 {
+        font-size: 1.15rem;
+    }
+
+    .speaker-title {
+        font-size: 0.85rem;
+        margin-bottom: 0;
+    }
+
+    .speaker-duo {
+        flex: 1 1 100%;
+        max-width: none;
+    }
+
+    .speaker-duo .speaker-image {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 0.9rem;
+    }
+
+    .speaker-duo-person {
+        flex: 0 1 auto;
+    }
+
+    .speaker-duo-person h3 {
+        white-space: nowrap;
+        font-size: 1.15rem;
+    }
+}
+
+/* Narrowest phones: long single-word reviewer names still need a little
+   more room in the two-column grid. */
+@media (max-width: 420px) {
+    .reviewers-grid {
+        gap: 0.5rem;
+    }
+
+    .reviewer-card {
+        padding: 0.6rem 0.6rem 0.6rem 0.7rem;
+    }
+
+    .reviewer-card h3 {
+        font-size: 0.8rem;
+    }
+}
