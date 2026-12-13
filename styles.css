@@ -1457,3 +1457,60 @@ section {
 .paper-link:focus-visible {
     background: rgb(32 217 255 / 15%);
 }
+
+/* ===========================
+   COMPACT MOBILE HEADER
+   Below 768px the nav used to stack into a tall column inside the sticky
+   header, which pinned ~400px (half a phone screen) over the page. Instead:
+   brand on one line, links on a single horizontally swipeable row, and the
+   disabled Submit pill hidden. Placed last so it overrides the earlier
+   768px/480px stacking rules.
+   =========================== */
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.35rem;
+        padding: 0.55rem 1rem 0.2rem;
+    }
+
+    .nav-brand h1 {
+        font-size: 1.15rem;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: left;
+        gap: 1.25rem;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 0.3rem 2.5rem 0.55rem 0;
+        /* fade at the right edge hints that the row scrolls */
+        -webkit-mask-image: linear-gradient(to right, #000 82%, transparent);
+        mask-image: linear-gradient(to right, #000 82%, transparent);
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links li {
+        flex: 0 0 auto;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .nav-links li:has(.nav-disabled) {
+        display: none;
+    }
+
+    /* menu taps land below the ~82px sticky header, not under it */
+    section[id] {
+        scroll-margin-top: 5.25rem;
+    }
+}

@@ -22,12 +22,27 @@ window.addEventListener('scroll', () => {
         }
     });
 
+    let activeLink = null;
     navLinks.forEach(link => {
         link.classList.remove('active');
         if (link.getAttribute('href').slice(1) === current) {
             link.classList.add('active');
+            activeLink = link;
         }
     });
+
+    // On phones the nav is one horizontally scrolling row: keep the active
+    // link visible by scrolling that row only (never the page itself).
+    const row = document.querySelector('.nav-links');
+    if (activeLink && row && row.scrollWidth > row.clientWidth &&
+            activeLink !== row._lastActive) {
+        row._lastActive = activeLink;
+        const li = activeLink.parentElement.getBoundingClientRect();
+        const box = row.getBoundingClientRect();
+        const left = row.scrollLeft + (li.left - box.left) -
+            (row.clientWidth - li.width) / 2;
+        row.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+    }
 });
 
 // Animate elements on scroll
