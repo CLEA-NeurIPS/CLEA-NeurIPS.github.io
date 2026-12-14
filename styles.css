@@ -1687,3 +1687,27 @@ section {
         font-size: 0.8rem;
     }
 }
+
+/* Sponsor credit in a schedule row (lunch). The logo is dark teal on
+   transparent, so it sits on a small white badge to stay legible on the
+   dark table. */
+.sponsor-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.6rem;
+}
+
+.sponsor-logo-link {
+    display: inline-flex;
+    line-height: 0;
+}
+
+.sponsor-logo {
+    height: 1.35rem;
+    width: auto;
+    background: #fff;
+    padding: 0.28rem 0.55rem;
+    border-radius: 6px;
+    box-sizing: content-box;
+}
