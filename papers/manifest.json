@@ -85,7 +85,7 @@
     },
     {
       "number": 22,
-      "title": "UniSD: Towards A Unified Self-Distillation Framework for Large Language Models",
+      "title": "UniSD: A Unified Self-Distillation Framework for Large Language Models",
       "forum": "zA2XV6JuJE",
       "file": "CLEA2026_22.pdf",
       "bytes": 1729125,
@@ -217,6 +217,15 @@
       "bytes": 597042,
       "sha256": "3ee9350d646b324fd07b71bc9865d5f2822fbb9ce92c8054ccdaedc8794462c7",
       "downloaded_at": "2026-12-06T05:13:12.292435+00:00"
+    },
+    {
+      "number": 59,
+      "title": "Sensitive but Not Specific: Log-Side Screening for Reward Hacking in Continually Updated Agents",
+      "forum": "rxl2Hus8Ze",
+      "file": "CLEA2026_59.pdf",
+      "bytes": 402611,
+      "sha256": "886813d5422c676f2a72de5a3ebc98e0bfbca74d2b1a786537dc9ea964d70e5f",
+      "downloaded_at": "2026-12-23T18:26:30.274730+00:00"
     },
     {
       "number": 60,
